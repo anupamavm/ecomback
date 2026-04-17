@@ -1,18 +1,16 @@
 package com.avm.ecomback.dto;
 
+import lombok.AllArgsConstructor;
+import lombok.Getter;
 import lombok.Setter;
 
 @Setter
+@Getter
+@AllArgsConstructor
 public class UserResponse {
 
     private Long id;
     private String name;
     private String email;
 
-    // constructor
-    public UserResponse(Long id, String name, String email) {
-        this.id = id;
-        this.name = name;
-        this.email = email;
-    }
 }

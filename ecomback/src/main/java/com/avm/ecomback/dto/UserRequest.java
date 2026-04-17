@@ -6,7 +6,7 @@ import lombok.Getter;
 import lombok.Setter;
 
 @Getter
-
+@Setter
 public class UserRequest {
 
     @NotBlank
@@ -15,5 +15,4 @@ public class UserRequest {
     @Email
     private String email;
 
-    // getters & setters
 }

@@ -45,4 +45,9 @@ public class UserController {
     public void deleteUser(@PathVariable Long id) {
         userService.deleteUser(id);
     }
+
+    @GetMapping("/test")
+    public UserResponse test() {
+        return new UserResponse(1L, "Test", "test@mail.com");
+    }
 }
