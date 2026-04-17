@@ -1,0 +1,20 @@
+services:
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: ecomback-dev
+    depends_on:
+      - postgres
+    ports:
+      - "8080:8080"
+
+    volumes:
+      - ./src:/app/src
+      - ./pom.xml:/app/pom.xml
+
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/ecombackdb
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: postgres

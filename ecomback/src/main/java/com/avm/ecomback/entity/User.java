@@ -1,4 +1,4 @@
-package com.avm.ecomback.model;
+package com.avm.ecomback.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
