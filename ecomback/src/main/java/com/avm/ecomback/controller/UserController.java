@@ -48,6 +48,6 @@ public class UserController {
 
     @GetMapping("/test")
     public UserResponse test() {
-        return new UserResponse(1L, "Test", "test@mail.com");
+        return new UserResponse(1L, "Test", "tested@mail.com");
     }
 }
